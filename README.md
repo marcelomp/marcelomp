@@ -4,7 +4,7 @@
 
 # marcelo — software & ai engineer
 
-`~/marcelo` · 📍 Brazil · [uifab.dev](https://uifab.dev)
+`~/marcelo` · 📍 Brazil · [bitforge.work](https://bitforge.work)
 
 <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS">&nbsp;<img src="https://img.shields.io/badge/Linux%20Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white" alt="Linux Mint">
 
@@ -103,7 +103,7 @@ full stack by range: **10+ years** across banking and financial systems
 <p>
   <a href="https://www.linkedin.com/in/marcelo-pereira-3bba2270/"><img src="https://img.shields.io/badge/LinkedIn-Marcelo-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/marcelomp"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://uifab.dev"><img src="https://img.shields.io/badge/uifab.dev-1F6FEB?style=flat-square&logo=readme&logoColor=white" alt="Website"></a>
+  <a href="https://bitforge.work"><img src="https://img.shields.io/badge/bitforge.work-1F6FEB?style=flat-square&logo=readme&logoColor=white" alt="Website"></a>
 </p>
 
 </div>
